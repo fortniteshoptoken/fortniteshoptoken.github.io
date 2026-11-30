@@ -151,7 +151,12 @@
     "relatedSlugs": [
       "fortnite-token-chance",
       "fortnite-shop-token-rewards",
-      "fortnite-shop-token-activation"
+      "fortnite-shop-token-activation",
+      "github",
+      "token",
+      "chest-finder",
+      "coin-chance",
+      "items"
     ],
     "lastReviewed": "2026-11-04"
   },
@@ -318,7 +323,11 @@
     "relatedSlugs": [
       "how-to-get-fortnite-shop-token",
       "fortnite-shop-token-rewards",
-      "fortnite-shop-token-activation"
+      "fortnite-shop-token-activation",
+      "github",
+      "token",
+      "coin-chance",
+      "items"
     ],
     "lastReviewed": "2026-11-04"
   },
@@ -477,7 +486,9 @@
     "relatedSlugs": [
       "fortnite-shop-token-activation",
       "how-to-get-fortnite-shop-token",
-      "fortnite-token-chance"
+      "fortnite-token-chance",
+      "coin-chance",
+      "items"
     ],
     "lastReviewed": "2026-11-04"
   },
@@ -731,7 +742,10 @@
     "relatedSlugs": [
       "how-to-get-fortnite-shop-token",
       "fortnite-token-chance",
-      "fortnite-shop-token-activation"
+      "fortnite-shop-token-activation",
+      "github",
+      "token",
+      "chest-finder"
     ],
     "lastReviewed": "2026-11-06"
   },
@@ -907,8 +921,553 @@
     ],
     "relatedSlugs": [
       "how-to-get-fortnite-shop-token",
-      "fortnite-token-chance"
+      "fortnite-token-chance",
+      "chest-finder"
     ],
     "lastReviewed": "2026-11-06"
+  },
+  {
+    "enabled": true,
+    "slug": "github",
+    "pageType": "guide",
+    "navLabel": "Github",
+    "title": "Github Fortnite Guide (2026) – How It Works & Tips",
+    "description": "Github Fortnite explained on PC and Steam: how it works, what it affects, the best way to use it and mistakes to avoid. Updated with full tables and tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Github Fortnite Guide: How It Works & Best Tips",
+      "lead": "The github fortnite searches here point to a chest counter for tracking Treasure Hunt Chest openings and matches; the available information does not establish a separate GitHub repository, live tracker, or Fortnite integration. The counter is manual, so it cannot access your account, show a live map, or report an official drop rate. Record chest openings and matches yourself, then use chests per match to compare how much you searched across sessions. A route may help you reach more chests, but no known location guarantees Pirate Shop Access. The sections below explain what the counter can measure, how to record a hunt, and what its results cannot tell you.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "what-the-fortnite-chest-counter-tracks",
+        "heading": "What the Fortnite Chest Counter Tracks",
+        "paragraphs": [
+          "Chests per match is the chest total divided by the match total. For example, opening 12 chests across four matches averages three per match, while opening 15 across five matches gives the same average. The second session had more openings overall, but both had the same search pace per match. That average doesn’t tell you whether the openings were spread evenly or came mostly from one match.",
+          "The counter doesn’t read your Fortnite account or pull in match results, so its totals reflect what you enter, not an in-game record. It doesn’t show a live map, mark unopened chests, or indicate where the next Pirate Shop Token might turn up.",
+          "A higher average means more recorded openings per match, not better odds on the next chest. The counter has no official drop-rate feed, and its totals aren’t a countdown to a reward. Use the chest total to see how many openings you recorded, and use the average when you want to compare sessions of different lengths."
+        ],
+        "table": {
+          "caption": "Github Fortnite at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "What the Fortnite Chest Counter Tracks",
+              "The Fortnite chest counter keeps two manual totals: Treasure Hunt Chests you opened and matches you played."
+            ],
+            [
+              "How to Record a Chest Hunt Consistently",
+              "Use one row per match and keep the same counting rule throughout the session."
+            ],
+            [
+              "What Treasure Hunt Chest Searches Can Award",
+              "In Treasure Hunters Battle Royale, Treasure Hunt Chests can award an event prize."
+            ],
+            [
+              "Use Routes to Search, Not to Guarantee a Token",
+              "If you’re planning a chest hunt in Treasure Hunters Battle Royale, consider Crossbones Isle as a stop, not a required destination."
+            ]
+          ]
+        },
+        "intro": "The Fortnite chest counter keeps two manual totals: Treasure Hunt Chests you opened and matches you played. The chest total shows how many openings you recorded across the session. The match total puts that number in context, so a longer session doesn’t automatically look like a more productive one."
+      },
+      {
+        "id": "how-to-record-a-chest-hunt-consistently",
+        "heading": "How to Record a Chest Hunt Consistently",
+        "paragraphs": [
+          "At the end of a session, compare total chest openings with total matches. Chest openings per match gives you a simple measure of how much searching you did across those games. It can help you compare your own sessions, especially when you use a similar route or play with a similar-sized squad. Treat it as a search-effort measure only. It does not predict whether a later chest will award Pirate Shop Access.",
+          "Keep the record consistent when a match ends early or you change your route. Count only chests you actually opened, and include each match in the match total. The available tracking information does not define special rules for partial matches, so applying the same personal rule each time makes your comparisons easier to interpret."
+        ],
+        "bullets": [
+          "After each match, note the chest openings and add one match to your total.",
+          "At the end of a session, divide chest openings by matches to compare searching across sessions.",
+          "Use the result to review your search effort, not to estimate token odds or guarantee a reward."
+        ],
+        "intro": "Use one row per match and keep the same counting rule throughout the session. Record the number of Treasure Hunt Chests you opened and the number of matches you played. Since the counter is manual, enter the figures yourself after each match rather than expecting it to read Fortnite activity automatically."
+      },
+      {
+        "id": "what-treasure-hunt-chest-searches-can-award",
+        "heading": "What Treasure Hunt Chest Searches Can Award",
+        "paragraphs": [
+          "Pirate Shop Access is a rare random reward from an eligible chest. Opening one does not guarantee that you will receive it, and a chest’s ordinary appearance does not reveal its outcome in advance. Treat each opening as a chance to receive an event prize rather than as a promised token drop.",
+          "If you receive Pirate Shop Access, it can let you claim eligible V-Bucks-priced Item Shop cosmetics during its active window. It does not grant free V-Bucks. Finding a chest and receiving the reward are separate outcomes, so plan around the possibility that a search produces no token."
+        ],
+        "intro": "In Treasure Hunters Battle Royale, Treasure Hunt Chests can award an event prize. An eligible chest may look like an ordinary loot chest, so appearance alone does not identify it as a special chest. The relevant distinction is whether the chest is eligible for the event reward."
+      },
+      {
+        "id": "use-routes-to-search-not-to-guarantee-a-token",
+        "heading": "Use Routes to Search, Not to Guarantee a Token",
+        "paragraphs": [
+          "When choosing between routes, favor the one that lets you check more chests without a long detour. For example, if you can reach several chests on your current path, there’s no reason to skip them just to reach a particular chest on Crossbones Isle. Visiting the island does not award Pirate Shop Access, and there’s no reason to repeat the same route solely because someone else found a token there.",
+          "Use the Fortnite Shop Token Locations and Best Chest Routes guide to compare reported search spots and choose a main route and a backup for solo or squad play."
+        ],
+        "intro": "If you’re planning a chest hunt in Treasure Hunters Battle Royale, consider Crossbones Isle as a stop, not a required destination. Pick your next stop before you commit to the first one. That way, if you arrive and find the chests you wanted to check already open, you have somewhere else to look instead of retracing your steps."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does the Fortnite chest counter connect to GitHub or a Fortnite account?",
+        "answer": "The described counter is manual and has no account access or live Fortnite feed. The available details do not establish a GitHub-hosted repository or an automatic connection, so chest openings and matches must be tracked by the player."
+      },
+      {
+        "question": "Can a chest tracker show where the next Pirate Shop Access token is?",
+        "answer": "No. The counter cannot locate the next token or guarantee a drop. It records how much chest searching you did, while the reward remains random; use the separate locations guide for reported route information."
+      },
+      {
+        "question": "What does chests per match tell you?",
+        "answer": "It indicates how much chest searching you completed in a match. You can use it to compare sessions or routes, but a higher count does not establish that the next chest is more likely to award Pirate Shop Access."
+      }
+    ],
+    "relatedSlugs": [
+      "fortnite-token-finder",
+      "how-to-get-fortnite-shop-token",
+      "fortnite-token-chance"
+    ],
+    "lastReviewed": "2026-11-30"
+  },
+  {
+    "enabled": true,
+    "slug": "token",
+    "pageType": "guide",
+    "navLabel": "Token",
+    "title": "Fortnite Token Explained (2026) – Mechanics & Best Tips",
+    "description": "Token in Fortnite on PC and Steam: how it works, step-by-step tips and what experienced players do differently. Includes updated tables and progression tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Fortnite Token Explained: Mechanics, Tips & Mistakes",
+      "lead": "The Fortnite token is Pirate Shop Access, a rare Treasure Hunters reward that lets you claim eligible Item Shop cosmetics. It does not give you V-Bucks, and Epic has not published an exact drop rate. Eligible Treasure Hunt Chests can award it, but no particular chest guarantees a drop. Finding the token and activating it are separate steps, so the day you get it is not necessarily the day your claim window starts. Use the table and steps below to pick your next move, read odds claims, and decide what to check before activating.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "pirate-shop-access-drops-from-eligible-treasure-hunt-chests",
+        "heading": "Pirate Shop Access Drops From Eligible Treasure Hunt Chests",
+        "paragraphs": [
+          "Treat the hunt as three separate situations. Before opening a chest, confirm that it is an eligible Treasure Hunt Chest. After an opening without the reward, continue the search rather than treating that chest as a guaranteed location. If Pirate Shop Access drops, move from hunting to planning when to activate it; receiving the reward and starting its claim window are separate steps."
+        ],
+        "bullets": [
+          "Still looking: search for eligible Treasure Hunt Chests in Treasure Hunters Battle Royale and open them for a chance at Pirate Shop Access.",
+          "Opened a chest without the token: keep searching; a single opening does not guarantee the reward.",
+          "Received Pirate Shop Access: pause the hunt and plan activation before beginning the claim window."
+        ],
+        "table": {
+          "caption": "Fortnite Token at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Pirate Shop Access Drops From Eligible Treasure Hunt Chests",
+              "To find Pirate Shop Access, play Treasure Hunters Battle Royale and open eligible Treasure Hunt Chests."
+            ],
+            [
+              "Rare Does Not Mean Epic Has Published a Drop Percentage",
+              "Rare describes how uncommon Pirate Shop Access is, but it doesn't tell you the chance of getting it from one eligible chest."
+            ],
+            [
+              "A Manual Tracker Counts Chests and Matches",
+              "Keep two separate tallies for each Fortnite token hunt: eligible Treasure Hunt Chests you opened and matches you played."
+            ],
+            [
+              "Activation Starts the 14-Day Claim Window",
+              "If you already have Pirate Shop Access, check which activation deadline applies before deciding when to start your 14 days."
+            ],
+            [
+              "Use Pirate Shop Access for Eligible Cosmetics, Not V-Bucks",
+              "Start with a cosmetic you actually want."
+            ]
+          ]
+        },
+        "intro": "To find Pirate Shop Access, play Treasure Hunters Battle Royale and open eligible Treasure Hunt Chests. Each eligible chest offers a chance at the rare reward, so keep searching if one opens without a token. A route can help you reach more chests, but it only creates more opportunities: no particular chest or known spot guarantees Pirate Shop Access."
+      },
+      {
+        "id": "rare-does-not-mean-epic-has-published-a-drop-percentage",
+        "heading": "Rare Does Not Mean Epic Has Published a Drop Percentage",
+        "paragraphs": [
+          "Extra decimal places tell you how a number was written, not how reliably it was calculated. An estimate that explains which chests were counted and how many were opened is easier to assess than a more precise figure with no explanation. Neither becomes an official drop rate just because other posts repeat it.",
+          "See the Fortnite token chance guide for a side-by-side comparison of the estimates."
+        ],
+        "bullets": [
+          "Check whether the percentage describes a drop from one eligible chest or the chance of getting at least one token across several openings. Those are different outcomes.",
+          "Look for a direct statement from Epic that gives the figure and says what it applies to. If the figure comes from player reports or third-party calculations, treat it as an estimate."
+        ],
+        "intro": "Rare describes how uncommon Pirate Shop Access is, but it doesn't tell you the chance of getting it from one eligible chest. When you see a precise Fortnite token percentage in a post or article, check what it measures and who supplied it before using it to set expectations for your next match."
+      },
+      {
+        "id": "a-manual-tracker-counts-chests-and-matches",
+        "heading": "A Manual Tracker Counts Chests and Matches",
+        "paragraphs": [
+          "Divide eligible chests opened by matches played to get chests per match. For example, opening 12 chests in six matches averages two per match, while opening nine in three matches averages three. The first session had more openings overall, but the second had more openings per match. Use the average to compare how many eligible chests you opened in sessions of different lengths, not how lucky you were or what will happen at the next chest.",
+          "If you came looking for a GitHub scanner or checker, use the manual chest counter in the Fortnite Token Finder guide to log your own totals. It does not read your Fortnite account or show live chest locations."
+        ],
+        "intro": "Keep two separate tallies for each Fortnite token hunt: eligible Treasure Hunt Chests you opened and matches you played. Add to the chest tally only after you open an eligible chest, not when you spot one. Count every match in the session, including matches where you opened no eligible chests. Leaving those matches out makes your average look higher than it was."
+      },
+      {
+        "id": "activation-starts-the-14-day-claim-window",
+        "heading": "Activation Starts the 14-Day Claim Window",
+        "paragraphs": [
+          "The last day to earn Pirate Shop Access and the last day to activate a token you already hold are different deadlines. An activation deadline tells you when to start using access you already have, not how long you can keep hunting for it. See the Pirate Shop Access activation guide for the date rules that apply to each window."
+        ],
+        "bullets": [
+          "Identify which of the two claim windows applies to your token before using any date to plan.",
+          "Check the activation deadline for that window. A deadline for the other window does not tell you how long you can wait.",
+          "Choose a start date that meets the deadline and gives you time to visit the Item Shop during the next 14 days. If you know you will be away from Fortnite, factor that in before starting the countdown."
+        ],
+        "intro": "If you already have Pirate Shop Access, check which activation deadline applies before deciding when to start your 14 days. Receiving the token gives you access to activate; activating it starts the countdown. Claiming an eligible cosmetic is a separate step you take while access is active."
+      },
+      {
+        "id": "use-pirate-shop-access-for-eligible-cosmetics-not-v-bucks",
+        "heading": "Use Pirate Shop Access for Eligible Cosmetics, Not V-Bucks",
+        "paragraphs": [
+          "When you claim a qualifying offer, you get the cosmetic itself. Its usual price isn't credited to your V-Bucks balance, so you can't redirect that amount toward something else. If the cosmetic you wanted doesn't qualify, claiming a different one won't give you currency to put toward your first choice.",
+          "Check each offer on its own, even when two cosmetics have the same price. If one qualifies, that tells you what you can claim from that offer, not what you can claim from the rest of the Item Shop. When comparing several cosmetics, check which ones qualify first, then choose among those based on what you would actually use."
+        ],
+        "intro": "Start with a cosmetic you actually want. While Pirate Shop Access is active, check whether the specific offer qualifies before deciding to claim it. Treat the V-Bucks price and eligibility as two separate pieces of information: the price tells you what the cosmetic normally costs, not whether your access covers it."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can a token tracker tell me how many tokens are left?",
+        "answer": "The manual counter cannot tell you how many remain. It does not read Fortnite account data, show a live map, or pull an official drop-rate feed. Treat its totals as a record of your own search, not a count of what is left in the event or an alert for the next drop."
+      },
+      {
+        "question": "Can a Fortnite token simulator tell me how many chests I need?",
+        "answer": "A simulator can show what would happen under the odds you put into it. Without an official per-chest rate, its result depends on an assumption, not a known game mechanic. A suggested chest count is not a quota you can hit to make the reward drop."
+      },
+      {
+        "question": "Can I recognize a token chest by how it looks?",
+        "answer": "An eligible Treasure Hunt Chest can look like an ordinary loot chest, so appearance alone is not a reliable shortcut. A chest that looks ordinary is not necessarily out of the running, and a chest that can award an event prize does not necessarily contain Pirate Shop Access."
+      }
+    ],
+    "relatedSlugs": [
+      "fortnite-token-chance",
+      "fortnite-token-finder",
+      "how-to-get-fortnite-shop-token"
+    ],
+    "lastReviewed": "2026-11-30"
+  },
+  {
+    "enabled": true,
+    "slug": "chest-finder",
+    "pageType": "guide",
+    "navLabel": "Chest Finder",
+    "title": "Chest Finder Fortnite (2026) – Tips & Strategy – Steam Guide",
+    "description": "Get more out of chest finder in Fortnite on PC and Steam: the mechanics that matter, a simple strategy to follow and the traps to avoid. Updated for Steam.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Chest Finder Fortnite: Strategy, Key Mechanics & What to Avoid",
+      "lead": "The phrase “chest finder Fortnite” refers here to a manual chest-hunt tracker, not a live map that locates chests or predicts a Pirate Shop Access drop. It records Treasure Hunt Chests opened and matches played so you can review your search sessions. Eligible chests in Treasure Hunters Battle Royale can award the rare event prize, but no known spot guarantees it. Use a consistent count for each match and treat chest totals as a record of your searching, not a measure of your odds. The sections below explain what to track, how to keep sessions comparable, and what the counter can and cannot tell you.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "what-a-fortnite-chest-finder-can-track",
+        "heading": "What a Fortnite Chest Finder Can Track",
+        "paragraphs": [
+          "In Treasure Hunters Battle Royale, opening an eligible Treasure Hunt Chest can award Pirate Shop Access. An eligible chest can look like an ordinary loot chest, so appearance alone is not enough to judge eligibility. The token is a rare random reward: an eligible opening still counts toward your chest total even when it does not award the token.",
+          "The counter has no live map or official drop-rate feed. It cannot mark unopened chests, tell whether a particular chest is eligible, or show where the next Pirate Shop Token will drop."
+        ],
+        "table": {
+          "caption": "Chest Finder Fortnite at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "What a Fortnite Chest Finder Can Track",
+              "The chest finder keeps two tallies: Treasure Hunt Chests you open and matches you play."
+            ],
+            [
+              "Record Chest Hunts Consistently Across Matches",
+              "Keep a tally of Treasure Hunt Chests you personally open, then add that tally to your session total at the end of the match."
+            ],
+            [
+              "Use a Route to Reach More Eligible Chests",
+              "Crossbones Isle is a reported search area for Treasure Hunt Chests in Treasure Hunters Battle Royale."
+            ],
+            [
+              "Separate Chest Counts From Official Drop Odds",
+              "There is no confirmed official per-chest percentage for Pirate Shop Access."
+            ],
+            [
+              "What Pirate Shop Access Does After You Find It",
+              "Pirate Shop Access lets you claim eligible Item Shop cosmetics that normally cost V-Bucks while your access is active."
+            ]
+          ]
+        },
+        "intro": "The chest finder keeps two tallies: Treasure Hunt Chests you open and matches you play. Both are entered by hand. The counter does not connect to your Fortnite account, so opening a chest in-game does not update the tally. A chest you spot but leave unopened is not a chest opening."
+      },
+      {
+        "id": "record-chest-hunts-consistently-across-matches",
+        "heading": "Record Chest Hunts Consistently Across Matches",
+        "paragraphs": [
+          "To find your chests per match, divide the session’s chest total by its match total. For example, 12 openings across 4 matches averages 3 per match, while 15 across 6 averages 2.5. The second session had more openings overall, but the first had more per match. That tells you how much searching each session produced per match, not which session was luckier."
+        ],
+        "bullets": [
+          "Count each chest once, when you open it. Leave out chests you only spot or find already open.",
+          "Keep solo and squad sessions separate if you want to compare them, and count only your own openings in both.",
+          "Check the match total before drawing conclusions. If one unusually busy match drives the average, log a few more before judging whether the difference holds."
+        ],
+        "intro": "Keep a tally of Treasure Hunt Chests you personally open, then add that tally to your session total at the end of the match. Add one to the match total at the same time. If you get eliminated before opening a chest, log the match with zero openings. Skipping those matches makes your average look higher than it was."
+      },
+      {
+        "id": "use-a-route-to-reach-more-eligible-chests",
+        "heading": "Use a Route to Reach More Eligible Chests",
+        "paragraphs": [
+          "Keep route planning focused on search coverage. Use the Fortnite shop token locations guide for the reported locations and route details, then record the chests you actually open in each match. That keeps your tracker useful without treating a route as a token finder or proof of improved drop odds.",
+          "Treasure Hunt Chests may look like ordinary loot chests, so appearance alone does not identify a guaranteed reward. The practical limit is simple: a route can organize where you search, but the token remains a rare random reward."
+        ],
+        "intro": "Crossbones Isle is a reported search area for Treasure Hunt Chests in Treasure Hunters Battle Royale. A route can help you reach more chests during a match, which gives you more opportunities to open eligible chests. It does not make Pirate Shop Access more likely at any particular spot, and no known location guarantees the reward."
+      },
+      {
+        "id": "separate-chest-counts-from-official-drop-odds",
+        "heading": "Separate Chest Counts From Official Drop Odds",
+        "paragraphs": [
+          "When someone shares a lucky pull, check whether they also say how many eligible chests they opened. A clip of the winning chest shows the outcome, not how many attempts came before it. Even when a player shares their full count, that gives you a result for their session, not the probability Epic uses. The same distinction applies to your own tally: zero drops is a result, not a zero percent drop rate.",
+          "The Fortnite Token Chance guide compares the reported estimates and uses worked examples to show what each would imply if it were accurate. Treat a precise figure as an estimate unless Epic confirms it, and do not turn it into a chest quota for your next session."
+        ],
+        "intro": "There is no confirmed official per-chest percentage for Pirate Shop Access. Your tally can show how many eligible chests you opened before a drop, but that number describes one hunt. Finding the token early does not make your result typical, and finishing a long session empty-handed does not mean the next chest is due to pay out."
+      },
+      {
+        "id": "what-pirate-shop-access-does-after-you-find-it",
+        "heading": "What Pirate Shop Access Does After You Find It",
+        "paragraphs": [
+          "Finding Pirate Shop Access does not start the countdown. The claiming window begins when you activate the token, so check the applicable deadline in the Fortnite Shop Token Activation guide before deciding whether to activate now or wait."
+        ],
+        "intro": "Pirate Shop Access lets you claim eligible Item Shop cosmetics that normally cost V-Bucks while your access is active. It does not add V-Bucks to your balance or make the whole shop free. If you have a specific item in mind, use the Fortnite Shop Token Rewards guide to check what qualifies and what is excluded."
+      }
+    ],
+    "faq": [
+      {
+        "question": "How does chest finder work in Fortnite?",
+        "answer": "This tracker relies on your manual entries for Treasure Hunt Chests opened and matches played. It has no live map, account access, or official drop-rate feed, so it can summarize your search activity but cannot identify the next chest or predict a reward."
+      },
+      {
+        "question": "Is chest finder worth it in Fortnite?",
+        "answer": "It is useful if you want a record of how many chests you opened across your matches. The count can help you review how much searching you did, but it does not improve your chance per chest or confirm that a token is due."
+      },
+      {
+        "question": "What is the best chest finder strategy in Fortnite?",
+        "answer": "Use the same counting method from match to match, record both openings and matches, and treat any route as a way to reach more chests. Crossbones Isle is a reported search area, but no known spot guarantees Pirate Shop Access."
+      }
+    ],
+    "relatedSlugs": [
+      "fortnite-token-finder",
+      "fortnite-shop-token-locations",
+      "how-to-get-fortnite-shop-token"
+    ],
+    "lastReviewed": "2026-11-30"
+  },
+  {
+    "enabled": true,
+    "slug": "coin-chance",
+    "pageType": "guide",
+    "navLabel": "Coin Chance",
+    "title": "Fortnite Coin Chance Guide (2026) – How It Works & Tips",
+    "description": "Fortnite Coin Chance explained on PC and Steam: how it works, what it affects, the best way to use it and mistakes to avoid. Updated with full tables and tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Fortnite Coin Chance Guide: How It Works & Best Tips",
+      "lead": "If you searched for Fortnite coin chance, the reward you’re looking for is Pirate Shop Access. There’s no official drop percentage for an individual chest. In Treasure Hunters Battle Royale, opening an eligible Treasure Hunt Chest gives you a chance at the reward, but visiting a particular spot doesn’t guarantee it. A route can help you reach more chests, and a manual counter can tell you how many you opened, but neither tells you what the next chest will drop. The quick comparison below separates drop odds from chest counts and points you to the guides for each.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "there-s-no-official-per-chest-drop-rate",
+        "heading": "There’s No Official Per-Chest Drop Rate",
+        "paragraphs": [
+          "When checking a Fortnite coin chance claim, look for who supplied the number and whether it describes an estimate or an announcement from Epic. If a post presents a precise figure without that distinction, the precision alone gives you no reason to trust it. Conflicting estimates also leave you without a confirmed baseline for calculating how likely you are to receive the reward.",
+          "For the detailed comparison of circulating figures, see the Fortnite Token Chance guide. Read any probability examples there as calculations using the stated assumptions. Their usefulness depends on those assumptions, and the underlying per-chest percentage remains unconfirmed by Epic."
+        ],
+        "table": {
+          "caption": "Fortnite Coin Chance at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "There’s No Official Per-Chest Drop Rate",
+              "Online drop-rate estimates and an Epic-confirmed probability carry different weight."
+            ],
+            [
+              "Eligible Treasure Hunt Chests Can Drop Pirate Shop Access",
+              "To search for Pirate Shop Access, play Treasure Hunters Battle Royale and open eligible Treasure Hunt Chests."
+            ],
+            [
+              "Choose a Route for Chest Access, Not a Guaranteed Drop",
+              "When comparing two routes, pick the one that lets you reach more eligible Treasure Hunt Chests in the match you’re playing."
+            ],
+            [
+              "Chest Counts Measure Your Search, Not Your Odds",
+              "To compare Fortnite hunt sessions, tally the eligible chests you actually open and the matches you play."
+            ]
+          ]
+        },
+        "intro": "Online drop-rate estimates and an Epic-confirmed probability carry different weight. Epic has not publicly verified an exact percentage for Pirate Shop Access, so figures circulating online should be treated as unofficial estimates. A percentage written with several decimal places still needs official confirmation before you can use it as the event’s stated rate."
+      },
+      {
+        "id": "eligible-treasure-hunt-chests-can-drop-pirate-shop-access",
+        "heading": "Eligible Treasure Hunt Chests Can Drop Pirate Shop Access",
+        "paragraphs": [
+          "An eligible Treasure Hunt Chest can resemble an ordinary loot chest. Keep that detail in mind while searching, because its familiar appearance can make it easy to overlook. Appearance alone also leaves an important question unanswered. The available chest description does not establish a visual marker that reliably distinguishes every eligible chest. Avoid assuming that a chest must have an unusual design to be worth checking.",
+          "For the full walkthrough, use the How to Get Fortnite Shop Token (Pirate Shop Access) guide. It covers the token hunt in more detail, including the steps for searching for the reward through eligible Treasure Hunt Chest openings."
+        ],
+        "intro": "To search for Pirate Shop Access, play Treasure Hunters Battle Royale and open eligible Treasure Hunt Chests. The reward comes from a chest opening, so the action to focus on is finding an eligible chest and opening it. Pirate Shop Access is described as a rare random reward from these chests."
+      },
+      {
+        "id": "choose-a-route-for-chest-access-not-a-guaranteed-drop",
+        "heading": "Choose a Route for Chest Access, Not a Guaranteed Drop",
+        "paragraphs": [
+          "If a planned chest has already been opened, compare the stops you can still reach rather than following the original route out of habit. For example, if your planned detour takes you to one remaining chest but another path puts several within reach, switch paths. The goal is to spend less of the match traveling to stops that no longer help your search.",
+          "A route recommendation tells you where to look, not what any chest will contain. Don’t pass up reachable chests just to visit a spot someone calls a guaranteed Pirate Shop Access drop. For landing spots and route options, see the Fortnite Shop Token Locations guide."
+        ],
+        "intro": "When comparing two routes, pick the one that lets you reach more eligible Treasure Hunt Chests in the match you’re playing. Count the chests you can realistically get to, not every chest on the suggested route. If a longer route includes more stops on paper but leaves you with fewer reachable chests, take the shorter route."
+      },
+      {
+        "id": "chest-counts-measure-your-search-not-your-odds",
+        "heading": "Chest Counts Measure Your Search, Not Your Odds",
+        "paragraphs": [
+          "For example, opening 12 chests in four matches averages three per match. Opening the same 12 in six matches averages two. Both sessions had the same number of openings, but the first gave you more openings per match.",
+          "The manual chest counter works from the numbers you enter, not from a live Fortnite map, your account, or an official drop-rate feed. It can’t show where the next Pirate Shop Token is or tell you what’s inside your next chest."
+        ],
+        "bullets": [
+          "Chest openings show how many eligible chests you opened during the session, regardless of how many matches it took.",
+          "Matches played show how many games you spent on the hunt, including games with no openings.",
+          "Chests per match is your total openings divided by matches played, which lets you compare sessions of different lengths."
+        ],
+        "intro": "To compare Fortnite hunt sessions, tally the eligible chests you actually open and the matches you play. Include matches where you opened none. Otherwise, your average describes only the matches where you found a chest, not the whole session."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is hunting for Pirate Shop Access worth it?",
+        "answer": "It’s worth treating as a bonus if you already enjoy Treasure Hunters Battle Royale and want Item Shop cosmetics. Pirate Shop Access lets you claim eligible cosmetics that normally cost V-Bucks while access is active. It won’t add V-Bucks to your balance, so it isn’t a way to save up currency."
+      },
+      {
+        "question": "Does the claim window start when the token drops?",
+        "answer": "The 14-day claiming window starts when you activate the applicable Pirate Shop Access reward, not when you find it in a chest. Receiving the reward and starting the clock are separate steps. Check the rules for your activation window before deciding when to start it."
+      },
+      {
+        "question": "Can a code unlock Pirate Shop Access?",
+        "answer": "Typing a code isn’t how you earn Pirate Shop Access. It’s a random event reward, not a cosmetic code you redeem. If you’re just trying to buy a cosmetic through the regular Item Shop, that’s separate from Pirate Shop Access and doesn’t require a special code either."
+      }
+    ],
+    "relatedSlugs": [
+      "fortnite-token-chance",
+      "how-to-get-fortnite-shop-token",
+      "fortnite-shop-token-rewards"
+    ],
+    "lastReviewed": "2026-11-30"
+  },
+  {
+    "enabled": true,
+    "slug": "items",
+    "pageType": "database",
+    "navLabel": "Items",
+    "title": "Fortnite Item Shop Token Chance List (2026) – Stats",
+    "description": "All Fortnite items on PC and Steam in one table: stats, rarity and how to get each one, plus which to prioritise first. Updated with full tables and tips.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Fortnite Item Shop Token Chance: Full List, Stats & How to Get Them",
+      "lead": "Epic has not confirmed an exact Fortnite Item Shop token chance for an eligible Treasure Hunt Chest. The Pirate Shop Token odds guide explains why the numbers circulating online are estimates, not official drop rates. Pirate Shop Access can drop from eligible chests in Treasure Hunters Battle Royale, but no fixed chest guarantees it. The token lets you claim qualifying Item Shop cosmetics while access is active, rather than adding V-Bucks to your balance. The table compares the token, cosmetics, and currency, and the steps separate finding the token from using it.",
+      "eyebrow": "Database"
+    },
+    "sections": [
+      {
+        "id": "pirate-shop-access-eligible-cosmetics-and-v-bucks-compared",
+        "heading": "Pirate Shop Access, Eligible Cosmetics, and V-Bucks Compared",
+        "paragraphs": [
+          "Think of Pirate Shop Access as permission to claim certain offers, not as store credit. The chest reward is the access itself; the cosmetic is what you claim separately in the Item Shop."
+        ],
+        "bullets": [
+          "Pirate Shop Access is the reward that opens up cosmetic claims during an active access window. Receiving it does not give you a specific outfit or other cosmetic.",
+          "Eligible Item Shop cosmetics are the offers you can claim with active access. They normally have a V-Bucks price, but a price in V-Bucks does not by itself make an offer eligible.",
+          "V-Bucks are the currency used for regular Item Shop purchases. Pirate Shop Access does not add V-Bucks to your balance or give you store credit to spend on an offer that does not qualify."
+        ],
+        "table": {
+          "caption": "Fortnite Item Shop Token Chance at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Pirate Shop Access, Eligible Cosmetics, and V-Bucks Compared",
+              "Think of Pirate Shop Access as permission to claim certain offers, not as store credit."
+            ],
+            [
+              "Open Eligible Treasure Hunt Chests to Look for the Token",
+              "To look for Pirate Shop Access, play Treasure Hunters Battle Royale, search for eligible Treasure Hunt Chests, and open them."
+            ],
+            [
+              "Check Cosmetic Eligibility Before Activating Access",
+              "Start with the specific Fortnite Item Shop offer you want."
+            ],
+            [
+              "Skip Claims of Guaranteed Drops or Exact Odds",
+              "A chest route can help you reach more Treasure Hunt Chests, but it cannot tell you which one will drop Pirate Shop Access."
+            ]
+          ]
+        },
+        "intro": "Think of Pirate Shop Access as permission to claim certain offers, not as store credit. The chest reward is the access itself; the cosmetic is what you claim separately in the Item Shop."
+      },
+      {
+        "id": "open-eligible-treasure-hunt-chests-to-look-for-the-token",
+        "heading": "Open Eligible Treasure Hunt Chests to Look for the Token",
+        "paragraphs": [
+          "A chest may look like an ordinary loot chest, and no particular chest or location is known to guarantee Pirate Shop Access. Keep searching eligible chests as you play; for the full acquisition walkthrough, see the Fortnite shop token guide."
+        ],
+        "bullets": [
+          "Play Treasure Hunters Battle Royale.",
+          "Find and open eligible Treasure Hunt Chests.",
+          "Treat each opening as a chance, not a guaranteed drop."
+        ],
+        "intro": "To look for Pirate Shop Access, play Treasure Hunters Battle Royale, search for eligible Treasure Hunt Chests, and open them. The reward is random, so opening a chest gives you a chance to find it rather than a guaranteed token."
+      },
+      {
+        "id": "check-cosmetic-eligibility-before-activating-access",
+        "heading": "Check Cosmetic Eligibility Before Activating Access",
+        "paragraphs": [
+          "Receiving Pirate Shop Access and activating it are separate steps. The 14-day claim window starts when you activate the token, not when you receive it. If you already see an eligible cosmetic you want, you have a concrete reason to start the window. If nothing eligible interests you, consider waiting, but check your activation deadline before putting it off.",
+          "See the Fortnite Shop Token Activation guide for the dates that apply to your token before you decide to wait."
+        ],
+        "intro": "Start with the specific Fortnite Item Shop offer you want. A V-Bucks price alone does not tell you whether Pirate Shop Access covers it. Check the offer in the shop before activating. If you cannot tell whether it qualifies, leave it off your list when deciding whether now is a good time to start."
+      },
+      {
+        "id": "skip-claims-of-guaranteed-drops-or-exact-odds",
+        "heading": "Skip Claims of Guaranteed Drops or Exact Odds",
+        "paragraphs": [
+          "Treat a precise percentage or a “one in” figure as an estimate unless Epic has published it as the chance per eligible chest. Even an official drop rate would describe probability, not promise a token after a set number of openings. The Pirate Shop Token odds guide compares the figures players are sharing."
+        ],
+        "intro": "A chest route can help you reach more Treasure Hunt Chests, but it cannot tell you which one will drop Pirate Shop Access. If a video shows someone getting the token from a particular chest, take it as an example of a successful drop, not a reason to expect the same result when you open that chest."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can you recognize an eligible Treasure Hunt Chest by its appearance?",
+        "answer": "An eligible Treasure Hunt Chest can look like ordinary loot, so appearance alone is not a reliable way to tell them apart. Eligibility only means the chest can award Pirate Shop Access; it does not mean the token is waiting inside."
+      },
+      {
+        "question": "What makes one chest route more useful than another?",
+        "answer": "Compare routes by how many eligible chests you can actually reach and open during a match. A route with more opportunities to open chests can make the search more efficient, but that is different from having a better drop rate at any particular stop."
+      },
+      {
+        "question": "Can a chest counter show where the next token will drop?",
+        "answer": "A manual counter records the chests you open and the matches you play. It does not read a live Fortnite map, connect to your account, or receive an official drop-rate feed. Use it to measure how much searching you did, not to locate the next reward."
+      }
+    ],
+    "relatedSlugs": [
+      "fortnite-token-chance",
+      "fortnite-shop-token-rewards",
+      "how-to-get-fortnite-shop-token"
+    ],
+    "lastReviewed": "2026-11-30"
   }
 ]
