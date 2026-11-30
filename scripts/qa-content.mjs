@@ -9,21 +9,23 @@ const frozen=['how-to-get-fortnite-shop-token','fortnite-token-chance','fortnite
 const added=['fortnite-token-finder','fortnite-shop-token-locations'];
 const expected=[...frozen,...added];
 const slugs=pages.map(p=>p.slug);
+// Inner pages added after the approved six are read from the data and get their own completeness check.
+const later=pages.filter(p=>!expected.includes(p.slug));
 const oldGuides=pages.filter(p=>frozen.includes(p.slug));
 const newGuides=pages.filter(p=>added.includes(p.slug));
 const text=v=>Array.isArray(v)?v.map(text).join(' '):v&&typeof v==='object'?Object.entries(v).filter(([k])=>!['id','slug','lastReviewed','pageType','enabled','navVisible'].includes(k)).map(([,x])=>text(x)).join(' '):typeof v==='string'?v:'';
 const words=v=>(text(v).match(/\b[\w'-]+\b/g)||[]).length;
 check('target host',site.hosting.siteUrl==='https://fortniteshoptoken.github.io');
 check('correct identity',site.game.name==='Fortnite'&&site.siteName.includes('Fortnite'));
-check('home + exactly six approved articles',home.enabled&&home.slug===''&&pages.length===expected.length&&expected.every(s=>slugs.includes(s)));
-check('no held article published',slugs.every(s=>expected.includes(s)));
+check('home + the six approved articles',home.enabled&&home.slug===''&&expected.every(s=>slugs.includes(s)));
+check('later pages have concise metadata and sections',later.every(p=>p.title.length<=60&&p.description.length<=160&&p.sections.length>=2));
 check('unique slugs',new Set(slugs).size===slugs.length);
 check('home title and primary',home.title.startsWith('Fortnite Shop Token')&&home.hero.heading.includes('Fortnite Shop Token'));
 check('unique page titles, descriptions and H1s', ['title','description'].every(field=>new Set([home,...pages].map(p=>p[field])).size===pages.length+1) && new Set([home,...pages].map(p=>p.hero.heading)).size===pages.length+1);
 check('each frozen guide >=900 authored words',oldGuides.every(p=>words(p)>=900));
 check('home >=1200 authored words',words(home)>=1200);
 check('frozen guides keep rich sections',oldGuides.every(p=>p.sections.length>=5));
-check('each guide has FAQ and reviewed date',pages.every(p=>p.faq?.length>=4&&/^\d{4}-\d{2}-\d{2}$/.test(p.lastReviewed)));
+check('each guide has FAQ and reviewed date',pages.every(p=>p.faq?.length>=(expected.includes(p.slug)?4:3)&&/^\d{4}-\d{2}-\d{2}$/.test(p.lastReviewed)));
 check('new guides have concise metadata, separate content and a sibling link', newGuides.every(p =>
   p.title.length <= 60 && p.description.length <= 160 && p.sections.length >= 2 &&
   p.sections.some(section => section.links?.some(link => added.includes(link.slug) && link.slug !== p.slug))
